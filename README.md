@@ -1,6 +1,10 @@
 # Complete Classification of Hadamard-Type Matrices over Arbitrary Finite Fields (`FORM-20482`)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24705890.svg)](https://doi.org/10.5281/zenodo.24705890)
 [![Unsolved Science PR #3219](https://img.shields.io/badge/unsolved--science-PR%20%233219-blue)](https://github.com/Okidoki9903/unsolved-science/pull/3219)
+
+- **Zenodo Archive (v1.0.0):** [https://doi.org/10.5281/zenodo.24705890](https://doi.org/10.5281/zenodo.24705890) ([Record 24705890](https://zenodo.org/records/24705890))
+- **Concept DOI (all versions):** [https://doi.org/10.5281/zenodo.24705889](https://doi.org/10.5281/zenodo.24705889)
 
 A **self-contained pure Lean 4 (`v4.36.0`) core formalization** and standalone mathematical paper resolving **FORM-20482** (*Hadamard-type Matrices on Finite Fields and Some Open Problems*, Kojima 2019, OpenAlex [`W2988051409`](https://openalex.org/W2988051409)): complete necessary and sufficient existence conditions and non-cyclic structural families for both **zero-allowing** ($`H H^T = n I_n`$) and **nowhere-zero** ($`H \in (\mathbb{F}_q^\times)^{n \times n}`$) Hadamard-type matrices over arbitrary finite fields $`\mathbb{F}_q`$ ($`q = p^k`$).
 
