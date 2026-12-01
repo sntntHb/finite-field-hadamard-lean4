@@ -1,0 +1,28 @@
+{
+  "title": "Complete Classification of Hadamard-Type Matrices over Arbitrary Finite Fields in Lean 4",
+  "upload_type": "software",
+  "access_right": "open",
+  "description": "Complete machine-checked resolution of Kojima's (2019) open existence and structural problems for Hadamard-type (H-type) matrices over arbitrary finite fields F_q (q = p^k) for both zero-allowing (H H^T = n I_n) and nowhere-zero (H in (F_q^x)^{n x n}) variants (FORM-20482, OpenAlex W2988051409; going beyond the odd-prime-field p !| n zero-allowing results of Kodama and Kojima 2024-2026). Proves unconditional nowhere-zero existence for n = 1 and even n >= 2 over every finite field F_q; exact odd-characteristic odd-order characterization n in (F_q)^2 via full Laplace determinant and Jordan elimination (det H)^2 = n^n; complete characteristic-2 nowhere-zero dichotomy (never for F_2 with odd n >= 3 or F_4 with n = 3, 5 via exhaustive orthogonal clique proof; always for F_4 with odd n >= 7 via bordered construction and F_{2^k}, k >= 3, via characteristic-2 Householder involutions); and five non-cyclic structural families (affine/cyclic, 2x2 block-circulant, Kronecker closure, generalized Householder/skew-Paley conference, and finite-field Hartley/DFT matrices). Formalized in pure Lean 4.36.0 core (FiniteFieldHadamard.lean, 5,308 lines, 815 declarations audited to standard axioms [propext, Classical.choice, Quot.sound] only, zero external imports, zero sorry) with pure-stdlib Python checks (verify_all.py).",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Hadamard-type matrices",
+    "finite fields",
+    "combinatorial designs",
+    "orthogonal matrices",
+    "characteristic 2",
+    "Lean 4",
+    "formal verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://openalex.org/W2988051409",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ]
+}
