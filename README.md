@@ -1,5 +1,7 @@
 # Complete Classification of Hadamard-Type Matrices over Arbitrary Finite Fields (`FORM-20482`)
 
+[![Verify Lean 4](https://github.com/sntntHb/finite-field-hadamard-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/finite-field-hadamard-lean4/actions/workflows/verify.yml)
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24705890.svg)](https://doi.org/10.5281/zenodo.24705890)
 [![Unsolved Science PR #3219](https://img.shields.io/badge/unsolved--science-PR%20%233219-blue)](https://github.com/Okidoki9903/unsolved-science/pull/3219)
 
